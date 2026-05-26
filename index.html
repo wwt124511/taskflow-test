@@ -413,6 +413,40 @@
       gap: 18px;
     }
 
+    .about-card {
+      padding: 26px;
+      background:
+        linear-gradient(135deg, rgba(34, 211, 238, 0.12), rgba(167, 139, 250, 0.08)),
+        var(--panel);
+    }
+
+    .about-card h3 {
+      margin: 0 0 16px;
+      font-size: clamp(24px, 3vw, 32px);
+    }
+
+    .about-card p {
+      margin: 0;
+      color: #b7c7db;
+      line-height: 1.8;
+    }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .about-tags span {
+      padding: 8px 11px;
+      border: 1px solid rgba(34, 211, 238, 0.16);
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.07);
+      color: #c8f6ff;
+      font-size: 13px;
+    }
+
     .work-card {
       position: relative;
       min-height: 360px;
@@ -667,6 +701,7 @@
       }
 
       .profile-panel,
+      .about-card,
       .timeline,
       .contact-band {
         padding: 18px;
@@ -699,6 +734,7 @@
         <span>Lin Chen Studio</span>
       </a>
       <div class="nav-links">
+        <a href="#about">关于</a>
         <a href="#work">项目</a>
         <a href="#skills">能力</a>
         <a href="#contact">联系</a>
@@ -759,6 +795,27 @@
           </div>
         </div>
       </aside>
+    </section>
+
+    <section id="about">
+      <div class="shell">
+        <div class="section-head">
+          <h2>关于我</h2>
+          <p>这里是展示个人背景的简介模块，内容为假数据。</p>
+        </div>
+        <div class="panel about-card">
+          <h3>林澈 · AI 产品设计师</h3>
+          <p>
+            6 年产品与体验设计经验，专注 AI 工具、数据平台和企业协作场景。擅长把复杂流程整理成清晰界面，并和产品、工程、算法团队一起推进原型验证与上线交付。
+          </p>
+          <div class="about-tags" aria-label="个人关键词">
+            <span>AI Copilot</span>
+            <span>数据可视化</span>
+            <span>企业 UX</span>
+            <span>设计系统</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="work">
